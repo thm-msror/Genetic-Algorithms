@@ -1,6 +1,6 @@
 # Genetic Algorithms
 
-Seminar presentation on **Genetic Algorithms (GA)** — a population-based metaheuristic optimization technique inspired by natural selection and evolutionary biology.
+Seminar presentation on **Genetic Algorithms (GA)**, a population-based metaheuristic optimization technique inspired by natural selection and evolutionary biology.
 
 ## Topic
 
